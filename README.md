@@ -4,7 +4,7 @@
 
 # Hello, I'm Clorky!
 
-**Aspiring Full-Stack Software Developer&nbsp; ·&nbsp; Experienced Graphic Designer&nbsp; ·&nbsp; Lifelong Learner**
+**Aspiring Developer&nbsp; ·&nbsp; Experienced Graphic Designer&nbsp; ·&nbsp; Lifelong Learner**
 
 I build modern applications while continuously sharpening my craft in both software development and design.
 

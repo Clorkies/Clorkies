@@ -1,125 +1,55 @@
-![Clorky Banner](https://i.imgur.com/HzdiKgf.jpeg)
+[![Clark Modequillo, software developer and graphic designer. Visit my developer portfolio.](assets/profile-banner.webp)](https://www.clorky.dev/)
 
-[![Explore the developer portfolio at clorky.dev, featuring The Clervinator, PresyoAni, and ClockOut](assets/portfolio-preview.webp)](https://clorky.dev/)
+I'm Clark, a computer science student and graphic designer from Cebu City. I build web apps, Android and Wear OS prototypes, and tools for learning. I also interned as an application developer at IBM, working on Java services and automated testing.
 
-<div align="center">
+[Developer portfolio](https://www.clorky.dev/) · [Design portfolio](https://design.clorky.dev/) · [Résumé](https://www.clorky.dev/Clark_Modequillo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/clark-modequillo)
 
-# Hello, I'm Clorky!
+## Featured work
 
-**Aspiring Developer&nbsp; ·&nbsp; Experienced Graphic Designer&nbsp; ·&nbsp; Lifelong Learner**
+[![Portfolio previews of the Scramble exam reviewer, Synchro sound-alert demo, and The Clervinator code playground.](assets/portfolio-preview.webp)](https://www.clorky.dev/#work)
 
-I build modern applications while continuously sharpening my craft in both software development and design.
+### [Scramble](https://scramble.clorky.dev/)
 
-<br>
+A PhilNITS Fundamental IT Engineer exam reviewer built around retrieval practice. Answer past exam questions, get feedback, and track which topics need more work.
 
-`Currently focused on` &nbsp;**C# / ASP.NET**&nbsp; · &nbsp;**React.js**&nbsp; · &nbsp;**Full-Stack Development**
+`Next.js` `TypeScript` `PostgreSQL` · [Read the case study](https://www.clorky.dev/#scramble)
 
-<br>
+### [Synchro](https://synchro-mvp.web.app/)
 
-### Portfolios
+A phone and smartwatch safety system for deaf and hard-of-hearing people. It recognizes sounds on-device, signals urgency through wrist vibrations, and can alert family when a critical alert goes unanswered. Won third place and Best in Logo at PitchPerfect 2026.
 
-<table>
-<tr>
-<td align="center" width="200">
-<a href="https://clorky.dev"><img src="https://i.imgur.com/UV5Wd98.png" width="64"></a>
-<br><br><strong>Developer</strong>
-<br><sub>clorky.dev</sub>
-</td>
-<td align="center" width="200">
-<a href="https://design.clorky.dev"><img src="https://i.imgur.com/dt06GLb.png" width="64"></a>
-<br><br><strong>Designer</strong>
-<br><sub>design.clorky.dev</sub>
-</td>
-</tr>
-</table>
+`Kotlin` `Jetpack Compose` `Wear OS` `LiteRT`
 
-<br>
+### [The Clervinator](https://clervinator.onrender.com/)
 
-### Tech Stack
+A browser-based interpreter for LEXOR, a teaching language. Write and run programs in the playground and get immediate diagnostics when something goes wrong.
 
-<table>
-<tr>
-<td align="right" valign="middle"><strong>Languages</strong></td>
-<td><img src="https://skillicons.dev/icons?i=cs,c,cpp,java,kotlin,ts,javascript,html,css&perline=9"></td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Frameworks&nbsp;&&nbsp;Libraries</strong></td>
-<td><img src="https://skillicons.dev/icons?i=dotnet,spring,react&perline=3"></td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Databases</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase&perline=3">
-<br>
-<img src="https://img.shields.io/badge/H2-09476B?style=flat&logo=h2database&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Build&nbsp;&&nbsp;Testing</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=maven&perline=1">
-<br>
-<img src="https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white">
-<img src="https://img.shields.io/badge/Mockito-78A641?style=flat&logoColor=white">
-<img src="https://img.shields.io/badge/JaCoCo-DF2A2A?style=flat&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>DevOps&nbsp;&&nbsp;Containers</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=docker,git,github&perline=3">
-<br>
-<img src="https://img.shields.io/badge/Podman-892CA0?style=flat&logo=podman&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Deployment&nbsp;&&nbsp;Hosting</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=vercel&perline=1">
-<br>
-<img src="https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white">
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Blockchain</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Cardano-0033AD?style=flat&logo=cardano&logoColor=white">
-<img src="https://img.shields.io/badge/Blockchain-121D33?style=flat&logo=blockchaindotcom&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>Tools&nbsp;&&nbsp;IDEs</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=idea,vscode,androidstudio,figma,notion,photoshop,illustrator,aftereffects&perline=8">
-<br>
-<img src="https://img.shields.io/badge/DBeaver-382923?style=flat&logo=dbeaver&logoColor=white">
-</td>
-</tr>
-</table>
+`Java` `Spring Boot` `Maven` · [View source](https://github.com/Clorkies/clervinator)
 
-<br>
+## Scramble in the wild
 
-### GitHub Stats
+[![Dot chart showing that 31 of the 99 nationwide October 2026 PhilNITS FE passers studied on Scramble. Each tile represents one passer.](assets/scramble-impact.webp)](https://www.clorky.dev/#scramble)
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=clorkies&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true"/>
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com/?user=clorkies&theme=catppuccin_mocha&hide_border=true"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=clorkies&bg_color=1e1e2e&color=cdd6f4&line=89b4fa&point=89dceb&area=true&hide_border=true"/>
-    </td>
-  </tr>
-</table>
+The work also became a research paper on browser-based retrieval practice, accepted at ICEEL 2026. [Read about the research](https://www.clorky.dev/#scramble).
 
-<br>
+## Toolbox
 
-<img src="https://komarev.com/ghpvc/?username=clorkies&color=89b4fa&style=flat&label=Profile+Views"/>
+| What I work on | Tools |
+| --- | --- |
+| Web apps and APIs | TypeScript, React, Next.js, C#, ASP.NET Core, Java, Spring Boot, PostgreSQL |
+| Android and wearables | Kotlin, Jetpack Compose, Wear OS, C++, LiteRT |
+| Testing and delivery | JUnit, Mockito, JaCoCo, Playwright, pytest, Git, Docker |
+| Interface and brand design | Figma, Photoshop, Illustrator, After Effects |
 
-</div>
+## Get in touch
+
+I'm open to software development roles and collaborations, especially on learning tools and accessibility projects. [Email me](mailto:clarkmodequillo434@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/clark-modequillo).
+
+<details>
+<summary>GitHub activity</summary>
+
+[Browse my repositories](https://github.com/Clorkies?tab=repositories)
+
+![GitHub activity for Clorkies](https://github-readme-activity-graph.vercel.app/graph?username=clorkies&bg_color=151210&color=f5efe9&line=ff815d&point=f5efe9&area=true&hide_border=true)
+
+</details>

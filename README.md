@@ -1,8 +1,21 @@
-[![Clark Modequillo, software developer and graphic designer. Visit my developer portfolio.](assets/profile-banner.webp)](https://www.clorky.dev/)
+![Clark Modequillo. Software developer in training, building thoughtful products.](assets/profile-banner.jpeg)
 
-I'm Clark, a computer science student and graphic designer from Cebu City. I build web apps, Android and Wear OS prototypes, and tools for learning. I also interned as an application developer at IBM, working on Java services and automated testing.
+<h1 align="center">Hello, I'm Clorky!</h1>
 
-[Developer portfolio](https://www.clorky.dev/) · [Design portfolio](https://design.clorky.dev/) · [Résumé](https://www.clorky.dev/Clark_Modequillo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/clark-modequillo)
+<p align="center">
+  <strong>Aspiring Developer ? Experienced Graphic Designer ? Lifelong Learner</strong>
+</p>
+
+<p align="center">
+  I'm a computer science student and graphic designer from Cebu City. I build web apps, Android and Wear OS prototypes, and tools for learning. At IBM, I worked on Java services and automated testing as an application developer intern.
+</p>
+
+<p align="center">
+  <a href="https://www.clorky.dev/"><strong>Developer portfolio</strong></a> ?
+  <a href="https://design.clorky.dev/"><strong>Design portfolio</strong></a> ?
+  <a href="https://www.clorky.dev/Clark_Modequillo_Resume.pdf">R?sum?</a> ?
+  <a href="https://www.linkedin.com/in/clark-modequillo">LinkedIn</a>
+</p>
 
 ## Featured work
 
@@ -41,15 +54,25 @@ The work also became a research paper on browser-based retrieval practice, accep
 | Testing and delivery | JUnit, Mockito, JaCoCo, Playwright, pytest, Git, Docker |
 | Interface and brand design | Figma, Photoshop, Illustrator, After Effects |
 
-## Get in touch
+<h2 align="center">GitHub Stats</h2>
 
-I'm open to software development roles and collaborations, especially on learning tools and accessibility projects. [Email me](mailto:clarkmodequillo434@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/clark-modequillo).
+<p align="center">
+  <img width="48%" alt="Clorkies' GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=clorkies&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=151210&amp;title_color=ff815d&amp;text_color=f5efe9&amp;icon_color=ff815d">
+  <img width="48%" alt="Clorkies' contribution streak" src="https://streak-stats.demolab.com/?user=clorkies&amp;theme=catppuccin-mocha&amp;hide_border=true&amp;background=151210&amp;ring=ff815d&amp;fire=ff815d&amp;currStreakLabel=ff815d">
+</p>
 
-<details>
-<summary>GitHub activity</summary>
+<p align="center">
+  <img width="100%" alt="Clorkies' GitHub activity graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Clorkies&amp;theme=gruvbox">
+</p>
 
-[Browse my repositories](https://github.com/Clorkies?tab=repositories)
+<h2 align="center">Get in touch</h2>
 
-![GitHub activity for Clorkies](https://github-readme-activity-graph.vercel.app/graph?username=clorkies&bg_color=151210&color=f5efe9&line=ff815d&point=f5efe9&area=true&hide_border=true)
+<p align="center">
+  I'm open to software development roles and collaborations, especially on learning tools and accessibility projects.
+</p>
 
-</details>
+<p align="center">
+  <a href="mailto:clarkmodequillo434@gmail.com">Email me</a> ?
+  <a href="https://www.linkedin.com/in/clark-modequillo">Connect on LinkedIn</a> ?
+  <a href="https://github.com/Clorkies?tab=repositories">Browse my repositories</a>
+</p>

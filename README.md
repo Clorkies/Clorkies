@@ -20,7 +20,7 @@
 ## Featured work
 
 <p align="center">
-  <a href="https://www.clorky.dev/#work"><picture><source media="(max-width: 620px)" srcset="assets/work-window-mobile.webp"><img width="100%" src="assets/work-window.webp" alt="clorky.dev. Open the developer portfolio."></picture></a><a href="https://scramble.clorky.dev/"><picture><source media="(max-width: 620px)" srcset="assets/work-scramble-mobile.webp"><img width="100%" src="assets/work-scramble.webp" alt="Open Scramble. Practice PhilNITS FE exams with feedback. Next.js, TypeScript, and PostgreSQL."></picture></a><a href="https://synchro-mvp.web.app/"><picture><source media="(max-width: 620px)" srcset="assets/work-synchro-mobile.webp"><img width="100%" src="assets/work-synchro.webp" alt="Try Synchro. Sound recognition, watch alerts, and family notifications for deaf and hard-of-hearing people. Kotlin, Jetpack Compose, Wear OS, and LiteRT. Third place and Best in Logo at PitchPerfect."></picture></a><a href="https://clervinator.onrender.com/"><picture><source media="(max-width: 620px)" srcset="assets/work-clervinator-mobile.webp"><img width="100%" src="assets/work-clervinator.webp" alt="Run The Clervinator. A LEXOR playground with immediate diagnostics. Java, Spring Boot, and Maven."></picture></a><a href="https://github.com/Clorkies/clervinator"><picture><source media="(max-width: 620px)" srcset="assets/work-source-mobile.webp"><img width="100%" src="assets/work-source.webp" alt="View The Clervinator source on GitHub."></picture></a>
+  <a href="https://www.clorky.dev/#work"><picture><source media="(max-width: 620px)" srcset="assets/work-window-mobile.webp"><img width="100%" src="assets/work-window.webp" alt="clorky.dev. Open the developer portfolio."></picture></a><a href="https://scramble.clorky.dev/"><picture><source media="(max-width: 620px)" srcset="assets/work-scramble-mobile.webp"><img width="100%" src="assets/work-scramble.webp" alt="Open Scramble. Practice PhilNITS FE exams with feedback. Next.js, TypeScript, and PostgreSQL."></picture></a><a href="https://synchro-mvp.web.app/"><picture><source media="(max-width: 620px)" srcset="assets/work-synchro-mobile.webp"><img width="100%" src="assets/work-synchro.webp" alt="Try Synchro. Sound recognition, watch alerts, and family notifications for deaf and hard-of-hearing people. Kotlin, Jetpack Compose, Wear OS, and LiteRT. Third place and Best in Logo at PitchPerfect."></picture></a><a href="https://clervinator.onrender.com/"><picture><source media="(max-width: 620px)" srcset="assets/work-clervinator-mobile.webp"><img width="100%" src="assets/work-clervinator.webp" alt="Run The Clervinator. A LEXOR playground with immediate diagnostics. Java, Spring Boot, and Maven."></picture></a>
 </p>
 
 ## Scramble in the wild
@@ -50,7 +50,7 @@ The work also became a research paper on browser-based retrieval practice, accep
   <img src="https://img.shields.io/badge/pytest-304664?logo=pytest&amp;logoColor=white" alt="pytest"></td>
   </tr>
   <tr>
-    <td align="center" valign="middle" width="50%"><p><strong>DevOps &amp; hosting</strong></p><img src="https://skillicons.dev/icons?i=docker,git,github,vercel&amp;perline=4" alt="Docker, Git, GitHub, and Vercel">
+    <td align="center" valign="middle" width="50%"><p><strong>DevOps &amp; hosting</strong></p><img src="https://skillicons.dev/icons?i=docker,git,github,vercel,ubuntu&amp;perline=5" alt="Docker, Git, GitHub, Vercel, and Ubuntu Linux">
   <br>
   <img src="https://img.shields.io/badge/Podman-304664?logo=podman&amp;logoColor=white" alt="Podman">
   <img src="https://img.shields.io/badge/Render-304664?logo=render&amp;logoColor=white" alt="Render">
@@ -59,6 +59,7 @@ The work also became a research paper on browser-based retrieval practice, accep
   <br><img src="https://img.shields.io/badge/DBeaver-304664?logo=dbeaver&amp;logoColor=white" alt="DBeaver"></td>
   </tr>
   <tr><td colspan="2" align="center"><strong>Blockchain</strong><br><img src="https://img.shields.io/badge/Cardano-304664?logo=cardano&amp;logoColor=white" alt="Cardano">
+  <a href="https://www.lace.io/"><img src="https://img.shields.io/badge/Lace-304664" alt="Lace Cardano wallet"></a>
   <img src="https://img.shields.io/badge/Blockchain-304664?logo=blockchaindotcom&amp;logoColor=white" alt="Blockchain"></td></tr>
 </table>
 </div>

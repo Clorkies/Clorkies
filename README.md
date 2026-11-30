@@ -20,19 +20,7 @@
 ## Featured work
 
 <p align="center">
-  <a href="https://www.clorky.dev/#work">
-    <picture>
-      <source media="(max-width: 580px)" srcset="assets/portfolio-preview-mobile.webp">
-      <img width="100%" src="assets/portfolio-preview.webp" alt="Scramble: practice PhilNITS FE exams with feedback. Built with Next.js, TypeScript, and PostgreSQL. Synchro: on-device sound recognition, smartwatch alerts, and family notifications for deaf and hard-of-hearing people. Won third place and Best in Logo at PitchPerfect 2026. Built with Kotlin, Jetpack Compose, Wear OS, and LiteRT. The Clervinator: run LEXOR programs with immediate diagnostics. Built with Java, Spring Boot, and Maven.">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://scramble.clorky.dev/">Open Scramble</a> &middot;
-  <a href="https://synchro-mvp.web.app/">Try Synchro</a> &middot;
-  <a href="https://clervinator.onrender.com/">Run The Clervinator</a> &middot;
-  <a href="https://github.com/Clorkies/clervinator">Clervinator source</a>
+  <a href="https://www.clorky.dev/#work"><picture><source media="(max-width: 620px)" srcset="assets/work-window-mobile.webp"><img width="100%" src="assets/work-window.webp" alt="clorky.dev. Open the developer portfolio."></picture></a><a href="https://scramble.clorky.dev/"><picture><source media="(max-width: 620px)" srcset="assets/work-scramble-mobile.webp"><img width="100%" src="assets/work-scramble.webp" alt="Open Scramble. Practice PhilNITS FE exams with feedback. Next.js, TypeScript, and PostgreSQL."></picture></a><a href="https://synchro-mvp.web.app/"><picture><source media="(max-width: 620px)" srcset="assets/work-synchro-mobile.webp"><img width="100%" src="assets/work-synchro.webp" alt="Try Synchro. Sound recognition, watch alerts, and family notifications for deaf and hard-of-hearing people. Kotlin, Jetpack Compose, Wear OS, and LiteRT. Third place and Best in Logo at PitchPerfect."></picture></a><a href="https://clervinator.onrender.com/"><picture><source media="(max-width: 620px)" srcset="assets/work-clervinator-mobile.webp"><img width="100%" src="assets/work-clervinator.webp" alt="Run The Clervinator. A LEXOR playground with immediate diagnostics. Java, Spring Boot, and Maven."></picture></a><a href="https://github.com/Clorkies/clervinator"><picture><source media="(max-width: 620px)" srcset="assets/work-source-mobile.webp"><img width="100%" src="assets/work-source.webp" alt="View The Clervinator source on GitHub."></picture></a>
 </p>
 
 ## Scramble in the wild
@@ -43,54 +31,37 @@ The work also became a research paper on browser-based retrieval practice, accep
 
 <h2 align="center">Tech Stack</h2>
 
-<p align="center">
-  <strong>Languages</strong><br>
-  <img src="https://skillicons.dev/icons?i=cs,c,cpp,java,kotlin,ts,javascript,html,css&amp;perline=5" alt="C#, C, C++, Java, Kotlin, TypeScript, JavaScript, HTML, and CSS">
-</p>
-
-<p align="center">
-  <strong>Frameworks</strong><br>
-  <img src="https://skillicons.dev/icons?i=dotnet,spring,react,nextjs&amp;perline=4" alt=".NET, Spring, React, and Next.js">
-  <br><sub>Jetpack Compose, Wear OS, LiteRT</sub>
-</p>
-
-<p align="center">
-  <strong>Databases</strong><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase&amp;perline=4" alt="PostgreSQL, MySQL, Supabase, and Firebase">
-  <br><img src="https://img.shields.io/badge/H2-304664" alt="H2">
-</p>
-
-<p align="center">
-  <strong>Build &amp; testing</strong><br>
-  <img src="https://skillicons.dev/icons?i=maven,py&amp;perline=2" alt="Maven and Python">
+<div align="center">
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="middle" width="50%"><p><strong>Languages</strong></p><img src="https://skillicons.dev/icons?i=cs,c,cpp,java,kotlin,ts,javascript,html,css&amp;perline=9" alt="C#, C, C++, Java, Kotlin, TypeScript, JavaScript, HTML, and CSS"></td>
+    <td align="center" valign="middle" width="50%"><p><strong>Frameworks</strong></p><img src="https://skillicons.dev/icons?i=dotnet,spring,react,nextjs&amp;perline=4" alt=".NET, Spring, React, and Next.js">
+  <br><sub>Jetpack Compose, Wear OS, LiteRT</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%"><p><strong>Databases</strong></p><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase&amp;perline=4" alt="PostgreSQL, MySQL, Supabase, and Firebase">
+  <br><img src="https://img.shields.io/badge/H2-304664" alt="H2"></td>
+    <td align="center" valign="middle" width="50%"><p><strong>Build &amp; testing</strong></p><img src="https://skillicons.dev/icons?i=maven,py&amp;perline=2" alt="Maven and Python">
   <br>
   <img src="https://img.shields.io/badge/JUnit%205-304664?logo=junit5&amp;logoColor=white" alt="JUnit 5">
   <img src="https://img.shields.io/badge/Mockito-304664" alt="Mockito">
   <img src="https://img.shields.io/badge/JaCoCo-304664" alt="JaCoCo">
   <img src="https://img.shields.io/badge/Playwright-304664" alt="Playwright">
-  <img src="https://img.shields.io/badge/pytest-304664?logo=pytest&amp;logoColor=white" alt="pytest">
-</p>
-
-<p align="center">
-  <strong>DevOps &amp; hosting</strong><br>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel&amp;perline=4" alt="Docker, Git, GitHub, and Vercel">
+  <img src="https://img.shields.io/badge/pytest-304664?logo=pytest&amp;logoColor=white" alt="pytest"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%"><p><strong>DevOps &amp; hosting</strong></p><img src="https://skillicons.dev/icons?i=docker,git,github,vercel&amp;perline=4" alt="Docker, Git, GitHub, and Vercel">
   <br>
   <img src="https://img.shields.io/badge/Podman-304664?logo=podman&amp;logoColor=white" alt="Podman">
   <img src="https://img.shields.io/badge/Render-304664?logo=render&amp;logoColor=white" alt="Render">
-  <img src="https://img.shields.io/badge/Railway-304664?logo=railway&amp;logoColor=white" alt="Railway">
-</p>
-
-<p align="center">
-  <strong>Blockchain</strong><br>
-  <img src="https://img.shields.io/badge/Cardano-304664?logo=cardano&amp;logoColor=white" alt="Cardano">
-  <img src="https://img.shields.io/badge/Blockchain-304664?logo=blockchaindotcom&amp;logoColor=white" alt="Blockchain">
-</p>
-
-<p align="center">
-  <strong>Design &amp; editors</strong><br>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,idea,vscode,androidstudio,notion&amp;perline=4" alt="Figma, Photoshop, Illustrator, After Effects, IntelliJ IDEA, VS Code, Android Studio, and Notion">
-  <br><img src="https://img.shields.io/badge/DBeaver-304664?logo=dbeaver&amp;logoColor=white" alt="DBeaver">
-</p>
+  <img src="https://img.shields.io/badge/Railway-304664?logo=railway&amp;logoColor=white" alt="Railway"></td>
+    <td align="center" valign="middle" width="50%"><p><strong>Design &amp; editors</strong></p><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,idea,vscode,androidstudio,notion&amp;perline=4" alt="Figma, Photoshop, Illustrator, After Effects, IntelliJ IDEA, VS Code, Android Studio, and Notion">
+  <br><img src="https://img.shields.io/badge/DBeaver-304664?logo=dbeaver&amp;logoColor=white" alt="DBeaver"></td>
+  </tr>
+  <tr><td colspan="2" align="center"><strong>Blockchain</strong><br><img src="https://img.shields.io/badge/Cardano-304664?logo=cardano&amp;logoColor=white" alt="Cardano">
+  <img src="https://img.shields.io/badge/Blockchain-304664?logo=blockchaindotcom&amp;logoColor=white" alt="Blockchain"></td></tr>
+</table>
+</div>
 
 <h2 align="center">GitHub Stats</h2>
 
@@ -103,7 +74,10 @@ The work also became a research paper on browser-based retrieval practice, accep
 
 <p align="center">
   <a href="https://github.com/Clorkies#contribution-activity">
-    <img width="100%" src="assets/contributions.svg" alt="GitHub contribution calendar with an animated cyan trail. Open GitHub for live activity.">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-still.png">
+      <img width="100%" src="assets/contributions-cyan.gif" alt="GitHub contribution calendar with an animated cyan trail. Open GitHub for live activity.">
+    </picture>
   </a>
 </p>
 

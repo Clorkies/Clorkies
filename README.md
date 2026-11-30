@@ -45,24 +45,82 @@ A browser-based interpreter for LEXOR, a teaching language. Write and run progra
 
 The work also became a research paper on browser-based retrieval practice, accepted at ICEEL 2026. [Read about the research](https://www.clorky.dev/#scramble).
 
-## Toolbox
+## Tech Stack
 
-| What I work on | Tools |
-| --- | --- |
-| Web apps and APIs | TypeScript, React, Next.js, C#, ASP.NET Core, Java, Spring Boot, PostgreSQL |
-| Android and wearables | Kotlin, Jetpack Compose, Wear OS, C++, LiteRT |
-| Testing and delivery | JUnit, Mockito, JaCoCo, Playwright, pytest, Git, Docker |
-| Interface and brand design | Figma, Photoshop, Illustrator, After Effects |
+<table>
+  <tr>
+    <th scope="row" align="left">Languages</th>
+    <td><img src="https://skillicons.dev/icons?i=cs,c,cpp,java,kotlin,ts,javascript,html,css&amp;perline=5" alt="C#, C, C++, Java, Kotlin, TypeScript, JavaScript, HTML, and CSS"></td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Frameworks</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=dotnet,spring,react,nextjs&amp;perline=4" alt=".NET, Spring, React, and Next.js">
+      <br><sub>Jetpack Compose, Wear OS, LiteRT</sub>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Databases</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase&amp;perline=4" alt="PostgreSQL, MySQL, Supabase, and Firebase">
+      <br><img src="https://img.shields.io/badge/H2-304664" alt="H2">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Build &amp; testing</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=maven,py&amp;perline=2" alt="Maven and Python">
+      <br>
+      <img src="https://img.shields.io/badge/JUnit%205-304664?logo=junit5&amp;logoColor=white" alt="JUnit 5">
+      <img src="https://img.shields.io/badge/Mockito-304664" alt="Mockito">
+      <img src="https://img.shields.io/badge/JaCoCo-304664" alt="JaCoCo">
+      <img src="https://img.shields.io/badge/Playwright-304664" alt="Playwright">
+      <img src="https://img.shields.io/badge/pytest-304664?logo=pytest&amp;logoColor=white" alt="pytest">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">DevOps &amp; hosting</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,git,github,vercel&amp;perline=4" alt="Docker, Git, GitHub, and Vercel">
+      <br>
+      <img src="https://img.shields.io/badge/Podman-304664?logo=podman&amp;logoColor=white" alt="Podman">
+      <img src="https://img.shields.io/badge/Render-304664?logo=render&amp;logoColor=white" alt="Render">
+      <img src="https://img.shields.io/badge/Railway-304664?logo=railway&amp;logoColor=white" alt="Railway">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Blockchain</th>
+    <td>
+      <img src="https://img.shields.io/badge/Cardano-304664?logo=cardano&amp;logoColor=white" alt="Cardano">
+      <img src="https://img.shields.io/badge/Blockchain-304664?logo=blockchaindotcom&amp;logoColor=white" alt="Blockchain">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Design &amp; editors</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,idea,vscode,androidstudio,notion&amp;perline=4" alt="Figma, Photoshop, Illustrator, After Effects, IntelliJ IDEA, VS Code, Android Studio, and Notion">
+      <br><img src="https://img.shields.io/badge/DBeaver-304664?logo=dbeaver&amp;logoColor=white" alt="DBeaver">
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img width="48%" alt="Clorkies' GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=clorkies&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=151210&amp;title_color=ff815d&amp;text_color=f5efe9&amp;icon_color=ff815d">
-  <img width="48%" alt="Clorkies' contribution streak" src="https://streak-stats.demolab.com/?user=clorkies&amp;theme=catppuccin-mocha&amp;hide_border=true&amp;background=151210&amp;ring=ff815d&amp;fire=ff815d&amp;currStreakLabel=ff815d">
+  <img width="48%" alt="Clorkies' GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=clorkies&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=101721&amp;title_color=a4bfff&amp;text_color=edf3ff&amp;icon_color=a4bfff">
+  <img width="48%" alt="Clorkies' contribution streak" src="https://streak-stats.demolab.com/?user=clorkies&amp;theme=catppuccin-mocha&amp;hide_border=true&amp;background=101721&amp;ring=a4bfff&amp;fire=a4bfff&amp;currStreakLabel=a4bfff">
 </p>
 
+<p align="center"><strong>Contributions over the past year</strong></p>
+
 <p align="center">
-  <img width="100%" alt="Clorkies' GitHub activity graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Clorkies&amp;theme=gruvbox">
+  <a href="https://github.com/Clorkies#contribution-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:a4bfff/Clorkies">
+      <source media="(prefers-color-scheme: light)" srcset="https://ghchart.xqsit94.in/light:557fce/Clorkies">
+      <img width="100%" alt="Calendar heatmap of Clorkies' GitHub contributions over the past year" src="https://ghchart.xqsit94.in/light:557fce/Clorkies">
+    </picture>
+  </a>
 </p>
 
 <h2 align="center">Get in touch</h2>
